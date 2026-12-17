@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "description": "Servidor multiplayer da Ilha da Irmandade (Socket.IO)",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "ilha-da-irmandade-servidor",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
